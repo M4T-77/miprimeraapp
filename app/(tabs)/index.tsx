@@ -59,7 +59,6 @@ const styles = StyleSheet.create({
   titleContainer: {
     flexDirection: 'row',
     alignItems: 'center',
-    color: 'blue',
     gap: 8,
   },
   stepContainer: {
